@@ -1,0 +1,39 @@
+# The seven rules of a great git commit message
+1. 제목과 본문을 한 줄 띄워서 분리합니다.
+2. 제목은 영문 기준 50글자 이내로 제한합니다.
+3. 제목의 첫 글자는 대문자로 작성합니다.
+4. 제목의 끝에는 마침표를 넣지 않습니다.
+5. 제목은 명령문으로, 과거형을 사용하지 않습니다.
+6. 본문의 각 행은 72글자 내로 제한합니다.
+7. 어떻게 보다는 무엇과 왜를 설명합니다.
+
+# Commit message types
+| Type | Description |
+| --- | --- |
+| Init | 초기화 |
+| Feat | 새로운 기능 추가 |
+| Fix | 버그 수정 |
+| Docs | 문서 작업, 수정 |
+| Refactor | 코드 리팩토링 |
+| Style | 코드 스타일 및 포맷 변경(코드 자체의 변경은 없는 경우, 함수/ 변수명 변경 포함) |
+| Test | 테스트 코드 작성, 테스트 리팩토링(프로덕션 코드 변경 X) |
+| Chore | 소스 코드를 건들지 않는 작업 - 빌드 테스트 업데이트, 패키지 매니저를 설정하는 경우(ex: gitignore) |
+| Design | CSS 등 UI 디자인 변경 |
+| Ci | CI 관련 설정 수정 |
+| Rename | 파일 혹은 폴더명을 수정하거나 옮기는 작업만 수행 |
+| Remove | 파일을 삭제하는 작업만 수행 |
+| Comment | 필요한 주석 추가 및 변경 |
+| Build | 빌드 관련 파일 수정 |
+| !BREAKING CHANGE | 커다란 API 변경 |
+| !HOTFIX | 급하게 치명적인 버그를 고쳐야 하는 경우 |
+
+# Example
+```
+Type: Commit Title - #1 
+
+Commit Description 
+
+```
+
+# Reference
+https://meetup.toast.com/posts/106
