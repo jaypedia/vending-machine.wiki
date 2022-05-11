@@ -1,11 +1,11 @@
 # The seven rules of a great git commit message
-1. 제목과 본문을 한 줄 띄워서 분리합니다.
-2. 제목은 영문 기준 50글자 이내로 제한합니다.
-3. 제목의 첫 글자는 대문자로 작성합니다.
-4. 제목의 끝에는 마침표를 넣지 않습니다.
-5. 제목은 명령문으로, 과거형을 사용하지 않습니다.
-6. 본문의 각 행은 72글자 내로 제한합니다.
-7. 어떻게 보다는 무엇과 왜를 설명합니다.
+1. Separate subject from body with a blank line
+2. Limit the subject line to 50 characters
+3. Capitalize the subject line
+4. Do not end the subject line with a period
+5. Use the imperative mood in the subject line
+6. Wrap the body at 72 characters
+7. Use the body to explain what and why vs. how
 
 # Commit message types
 | Type | Description |
