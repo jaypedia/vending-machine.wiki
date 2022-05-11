@@ -29,9 +29,9 @@
 
 # Example
 ```
-Type: Commit Title - #1 
+Type: Subject (#1) 
 
-Commit Description 
+Body (72 characters)
 
 ```
 
